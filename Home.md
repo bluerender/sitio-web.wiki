@@ -1,4 +1,6 @@
 # Welcome to the sitio-web wiki!
-Nota: Carrusel en widget todo el sitio: AR: Carrusel de entradas de 3 columnas
+La zona Wiki de este proyecto nos servirá para explicar, con más o menos detalle, el [Code](https://github.com/bluerender/sitio-web/blob/main/function.php) del mismo.
+
+
 ***
 
