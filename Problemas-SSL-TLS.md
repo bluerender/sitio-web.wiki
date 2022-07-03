@@ -21,3 +21,5 @@ _Input a domain name to delete its dynamic domain security policies (HSTS and Ex
 Domain: _nombre del dominio_
 
 Clic sobre **DELETE**
+
+fin
