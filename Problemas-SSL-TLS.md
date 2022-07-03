@@ -22,4 +22,3 @@ Domain: _nombre del dominio_
 
 Clic sobre **DELETE**
 
-fin
