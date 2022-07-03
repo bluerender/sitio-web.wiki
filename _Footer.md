@@ -4,4 +4,4 @@
 
 
 ***
-[bluerender.es](https://bluerender.es) - Editor: César L Sard.
+[bluerender.es](https://bluerender.es) - Editor: César L Sard [@clsard](@clsard)
