@@ -1,4 +1,4 @@
-# ¡Bienvenido a la zona Wiki del repositorio!
+# Bienvenido a la zona Wiki del repositorio!
 
 [de bluerender.es](https://bluerender.es)
 
